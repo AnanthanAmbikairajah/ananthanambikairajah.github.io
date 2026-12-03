@@ -40,12 +40,21 @@ author_profile: true
 </style>
 
 <div class="lab-grid">
-{% assign members = site.lab | sort: "order" %}
-{% for member in members %}
-  <div class="lab-person">
-    <img src="{{ member.photo | relative_url }}" alt="{{ member.name }}">
-    <p class="lab-name">{{ member.name }}</p>
-    <p class="lab-role">{{ member.position }}</p>
-  </div>
-{% endfor %}
+{%- assign members = site.lab | sort: "order" -%}
+{%- for member in members %}
+<div class="lab-person">
+<img src="{{ member.photo | relative_url }}" alt="{{ member.name }}">
+<p class="lab-name">{{ member.name }}</p>
+<p class="lab-role">{{ member.position }}</p>
+{%- if member.thesis and member.thesis != "" %}
+<p class="lab-thesis">{{ member.thesis }}</p>
+{%- endif %}
+{%- if member.email or member.scholar %}
+<p class="lab-links">
+{%- if member.email %}<a href="mailto:{{ member.email }}">Email</a>{% endif -%}
+{%- if member.scholar %}<a href="{{ member.scholar }}" target="_blank" rel="noopener">Scholar</a>{% endif -%}
+</p>
+{%- endif %}
+</div>
+{%- endfor %}
 </div>
