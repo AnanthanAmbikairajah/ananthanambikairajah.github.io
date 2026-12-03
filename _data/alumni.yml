@@ -4,6 +4,7 @@
 
 - name: Tergel Namsrai
   level: Masters
+  University: Australian National University
   year: 2020
 
 - name: Stephen Rowe
@@ -48,3 +49,9 @@
 - name: Tarun Sharma
   level: Honours
   year: 2022
+  
+  
+- name: Beren Kilic
+  level: Undergraduate
+  University: Queen Mary University of London
+  year: 2027
