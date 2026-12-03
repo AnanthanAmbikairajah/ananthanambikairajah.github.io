@@ -118,6 +118,11 @@ author_profile: true
     font-size: 0.85em;
     margin-left: 0.5em;
   }
+  .alumni-list .alumni-affil {
+    display: block;
+    color: #999;
+    font-size: 0.8em;
+  }
   .alumni-list .alumni-note {
     display: block;
     color: #777;
@@ -128,14 +133,15 @@ author_profile: true
 
 ## Alumni
 
-{%- assign levels = "Masters,Honours" | split: "," %}
+{%- assign levels = "Masters,Honours,Undergraduate" | split: "," %}
 {%- for level in levels %}
 {%- assign people = site.data.alumni | where: "level", level | sort: "year" | reverse %}
 {%- if people.size > 0 %}
 <h3>{{ level }}</h3>
 <ul class="alumni-list">
 {%- for p in people %}
-<li>{{ p.name }}<span class="alumni-year">{{ p.year }}</span>{% if p.note %}<span class="alumni-note">{{ p.note }}</span>{% endif %}</li>
+{%- assign aff = p.affiliation | default: p.University %}
+<li>{{ p.name }}<span class="alumni-year">{{ p.year }}</span>{% if aff %}<span class="alumni-affil">{{ aff }}</span>{% endif %}{% if p.note %}<span class="alumni-note">{{ p.note }}</span>{% endif %}</li>
 {%- endfor %}
 </ul>
 {%- endif %}
