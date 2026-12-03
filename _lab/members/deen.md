@@ -3,5 +3,5 @@ name: Deen Misic
 position: PhD Candidate
 email: deen.misic@canberra.edu.au
 photo: /assets/images/people/deen.jpg
-order: 2
+order: 4
 ---
