@@ -5,11 +5,11 @@
 # prevent it from being included in the site.
 
 main:
+  - title: "Lab"
+    url: /lab/    
+
   - title: "Publications"
     url: /publications/
-
-  - title: "Brain Health, Ageing & Cognition Lab (BHACL)"
-    url: /lab/    
 
   - title: "Teaching"
     url: /teaching/  
