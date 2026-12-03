@@ -1,0 +1,50 @@
+# Past lab members. Save this file as _data/alumni.yml
+# To add someone, copy a block and edit it. Level must be exactly "Masters" or "Honours".
+# Optional: add  note: "..."  to show a line under the name (e.g. a prize), with the student's consent.
+
+- name: Tergel Namsrai
+  level: Masters
+  year: 2020
+
+- name: Stephen Rowe
+  level: Honours
+  year: 2026
+- name: Khanak Lashkari
+  level: Honours
+  year: 2026
+- name: Nicole Williams
+  level: Honours
+  year: 2026
+- name: Abha Modak
+  level: Honours
+  year: 2026
+
+- name: Emily Clay
+  level: Honours
+  year: 2024
+- name: Caleb Walk
+  level: Honours
+  year: 2024
+- name: Deahne Hurditch
+  level: Honours
+  year: 2024
+- name: Sebastian Armstrong
+  level: Honours
+  year: 2024
+
+- name: Siena Montgomery
+  level: Honours
+  year: 2023
+- name: Georgina Todd
+  level: Honours
+  year: 2023
+
+- name: Letetia Mackenzie
+  level: Honours
+  year: 2022
+- name: Mateus Viana Dos Santos
+  level: Honours
+  year: 2022
+- name: Tarun Sharma
+  level: Honours
+  year: 2022

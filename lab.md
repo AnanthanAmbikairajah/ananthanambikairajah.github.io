@@ -58,3 +58,45 @@ author_profile: true
 </div>
 {%- endfor %}
 </div>
+
+<style>
+  .alumni-list {
+    list-style: none;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    columns: 2 220px;
+    column-gap: 2rem;
+  }
+  .alumni-list li {
+    break-inside: avoid;
+    padding: 0.15rem 0;
+    font-size: 0.95em;
+  }
+  .alumni-list .alumni-year {
+    color: #999;
+    font-size: 0.85em;
+    margin-left: 0.5em;
+  }
+  .alumni-list .alumni-note {
+    display: block;
+    color: #777;
+    font-size: 0.8em;
+    font-style: italic;
+  }
+</style>
+
+## Alumni
+
+{%- assign levels = "Masters,Honours" | split: "," %}
+{%- for level in levels %}
+{%- assign people = site.data.alumni | where: "level", level | sort: "year" | reverse %}
+{%- if people.size > 0 %}
+<h3>{{ level }}</h3>
+<ul class="alumni-list">
+{%- for p in people %}
+<li>{{ p.name }}<span class="alumni-year">{{ p.year }}</span>{% if p.note %}<span class="alumni-note">{{ p.note }}</span>{% endif %}</li>
+{%- endfor %}
+</ul>
+{%- endif %}
+{%- endfor %}
+
