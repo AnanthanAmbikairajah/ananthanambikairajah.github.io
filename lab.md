@@ -8,9 +8,9 @@ author_profile: true
 <style>
   .lab-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-    gap: 2rem 1.25rem;
-    margin: 1.5rem 0 2rem;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 2.5rem 1.5rem;
+    margin: 2rem 0 2.5rem;
   }
   .lab-person {
     text-align: center;
@@ -21,30 +21,63 @@ author_profile: true
     aspect-ratio: 1 / 1;
     object-fit: cover;
     object-position: center 20%;
-    border-radius: 8px;
-    background: #e8e8e8;
+    border-radius: 10px;
+    background: #eceff1;
     margin: 0 auto;
   }
+  /* For cut-out photos on a white background: blends the white into the tint */
+  .lab-person img.cutout {
+    mix-blend-mode: multiply;
+    object-position: center 35%;
+  }
+  .lab-person p {
+    margin: 0;
+    line-height: 1.3;
+  }
+  /* Reserve two lines for the name so roles and icons line up across the row */
   .lab-person .lab-name {
-    margin: 0.7rem 0 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    min-height: 2.6em;
+    margin-top: 0.75rem;
     font-weight: 600;
-    font-size: 0.95em;
-    line-height: 1.25;
+    font-size: 0.85em;
+    text-wrap: balance;
   }
   .lab-person .lab-role {
-    margin: 0.15rem 0 0;
-    font-size: 0.8em;
+    margin-top: 0.2rem;
+    font-size: 0.75em;
     color: #777;
-    line-height: 1.25;
+  }
+  .lab-person .lab-thesis {
+    margin-top: 0.4rem;
+    font-size: 0.72em;
+    font-style: italic;
+    color: #555;
+  }
+  .lab-person .lab-links {
+    margin-top: 0.5rem;
+    font-size: 0.95em;
+  }
+  .lab-person .lab-links a {
+    display: inline-block;
+    margin: 0 0.35em;
+    color: #6aa9c4;
+    border-bottom: none;
+    text-decoration: none;
+  }
+  .lab-person .lab-links a:hover {
+    color: #2f6f8f;
   }
 </style>
+
 
 <div class="lab-grid">
 {%- assign members = site.lab | sort: "order" -%}
 {%- for member in members %}
 <div class="lab-person">
-<img src="{{ member.photo | relative_url }}" alt="{{ member.name }}">
-<p class="lab-name">{{ member.name }}</p>
+<img src="{{ member.photo | relative_url }}" alt="{{ member.name }}"{% if member.cutout %} class="cutout"{% endif %}><p class="lab-name">{{ member.name }}</p>
 <p class="lab-role">{{ member.position }}</p>
 {%- if member.thesis and member.thesis != "" %}
 <p class="lab-thesis">{{ member.thesis }}</p>
