@@ -51,8 +51,8 @@ author_profile: true
 {%- endif %}
 {%- if member.email or member.scholar %}
 <p class="lab-links">
-{%- if member.email %}<a href="mailto:{{ member.email }}">Email</a>{% endif -%}
-{%- if member.scholar %}<a href="{{ member.scholar }}" target="_blank" rel="noopener">Scholar</a>{% endif -%}
+{%- if member.email %}<a href="mailto:{{ member.email }}" title="Email" aria-label="Email {{ member.name }}"><i class="fas fa-envelope"></i></a>{% endif -%}
+{%- if member.scholar %}<a href="{{ member.scholar }}" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar profile of {{ member.name }}"><i class="ai ai-google-scholar"></i></a>{% endif -%}
 </p>
 {%- endif %}
 </div>
