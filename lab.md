@@ -1,7 +1,8 @@
 ---
-layout: default
-title: "Ambikairajah Brain Health Lab"
+layout: single
+title: "Ambikairajah Lab"
 permalink: /lab/
+author_profile: true
 ---
 
 ## About the Lab
@@ -35,20 +36,14 @@ Developing and evaluating statistical and predictive models to identify individu
 Our lab brings together researchers and students from diverse backgrounds and disciplines.
 
 {% assign members = site.lab | sort: "order" %}
-
 {% for member in members %}
 
 ### {{ member.name }}
 
-{% assign members = site.lab | sort: "order" %}
+![{{ member.name }}]({{ member.photo | relative_url }}){: width="160" }
 
-{% for member in members %}
-  ### {{ member.name }}
+**{{ member.position }}**
 
-  ![{{ member.name }}]({{ member.photo | relative_url }})
-
-  **{{ member.position }}**
-
-  {{ member.research_interests }}
+{{ member.research_interests }}
 
 {% endfor %}
