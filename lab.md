@@ -5,45 +5,49 @@ permalink: /lab/
 author_profile: true
 ---
 
-## About the Lab
+<style>
+  .lab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 2rem 1.25rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .lab-person {
+    text-align: center;
+  }
+  .lab-person img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 8px;
+    background: #e8e8e8;
+    margin: 0 auto;
+  }
+  .lab-person .lab-name {
+    margin: 0.7rem 0 0;
+    font-weight: 600;
+    font-size: 0.95em;
+    line-height: 1.25;
+  }
+  .lab-person .lab-role {
+    margin: 0.15rem 0 0;
+    font-size: 0.8em;
+    color: #777;
+    line-height: 1.25;
+  }
+</style>
 
-The Ambikairajah Brain Health Lab investigates the factors that shape brain health across the lifespan, with a particular focus on cognitive ageing, dementia and the biological, psychological and social determinants of brain health.
+## Lab Members
 
-Our research integrates neuroscience, psychology, epidemiology, neuroimaging and statistical modelling to understand individual differences in brain health, identify risk factors and improve the prediction of cognitive and neurological outcomes.
-
-## Research
-
-Our research encompasses several interconnected areas:
-
-### Brain health across the lifespan
-
-Understanding how biological, psychological and environmental factors influence brain health and cognitive function throughout life.
-
-### Dementia and neurodegeneration
-
-Investigating the clinical presentation, progression and diagnosis of neurodegenerative diseases, including factors contributing to diagnostic delay and inequity.
-
-### Sex-specific brain health
-
-Examining differences between women and men in brain ageing, dementia risk and cognitive trajectories, including the influence of reproductive ageing and menopause.
-
-### Prediction and precision health
-
-Developing and evaluating statistical and predictive models to identify individuals at risk of cognitive decline and dementia.
-
-## People
-
-Our lab brings together researchers and students from diverse backgrounds and disciplines.
-
+<div class="lab-grid">
 {% assign members = site.lab | sort: "order" %}
 {% for member in members %}
-
-### {{ member.name }}
-
-![{{ member.name }}]({{ member.photo | relative_url }}){: width="160" }
-
-**{{ member.position }}**
-
-{{ member.research_interests }}
-
+  <div class="lab-person">
+    <img src="{{ member.photo | relative_url }}" alt="{{ member.name }}">
+    <p class="lab-name">{{ member.name }}</p>
+    <p class="lab-role">{{ member.position }}</p>
+  </div>
 {% endfor %}
+</div>
