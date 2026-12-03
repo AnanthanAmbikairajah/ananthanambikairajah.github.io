@@ -39,8 +39,6 @@ author_profile: true
   }
 </style>
 
-## Lab Members
-
 <div class="lab-grid">
 {% assign members = site.lab | sort: "order" %}
 {% for member in members %}
