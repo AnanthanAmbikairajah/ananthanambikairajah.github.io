@@ -1,10 +1,7 @@
-
 ---
-layout: single
+layout: default
 title: "Ambikairajah Brain Health Lab"
 permalink: /lab/
-author_profile: false
-classes: wide
 ---
 
 ## About the Lab
