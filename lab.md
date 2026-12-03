@@ -28,7 +28,7 @@ author_profile: true
   /* For cut-out photos on a white background: blends the white into the tint */
   .lab-person img.cutout {
     mix-blend-mode: multiply;
-    object-position: center 35%;
+    object-position: center 5%;
   }
   .lab-person p {
     margin: 0;
