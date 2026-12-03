@@ -1,6 +1,5 @@
 ---
 layout: single
-title: "Ambikairajah Lab"
 permalink: /lab/
 author_profile: true
 ---
