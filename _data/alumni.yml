@@ -1,5 +1,5 @@
 # Past lab members. Save this file as _data/alumni.yml
-# To add someone, copy a block and edit it. Level must be exactly "Masters" or "Honours".
+# To add someone, copy a block and edit it. Level must be exactly "Masters" or "Honours" or "Undergraduate".
 # Optional: add  note: "..."  to show a line under the name (e.g. a prize), with the student's consent.
 
 - name: Tergel Namsrai
@@ -44,9 +44,11 @@
 - name: Siena Montgomery
   level: Honours
   year: 2023
+  affiliation: University of Canberra
 - name: Georgina Todd
   level: Honours
   year: 2023
+  affiliation: University of Canberra
 
 - name: Letetia Mackenzie
   level: Honours
