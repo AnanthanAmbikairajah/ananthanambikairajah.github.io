@@ -50,6 +50,11 @@ author_profile: true
     font-size: 0.75em;
     color: #777;
   }
+  .lab-person .lab-affiliation {
+    margin-top: 0.15rem;
+    font-size: 0.7em;
+    color: #999;
+  }
   .lab-person .lab-thesis {
     margin-top: 0.4rem;
     font-size: 0.72em;
@@ -79,6 +84,9 @@ author_profile: true
 <div class="lab-person">
 <img src="{{ member.photo | relative_url }}" alt="{{ member.name }}"{% if member.cutout %} class="cutout"{% endif %}><p class="lab-name">{{ member.name }}</p>
 <p class="lab-role">{{ member.position }}</p>
+{%- if member.affiliation and member.affiliation != "" %}
+<p class="lab-affiliation">{{ member.affiliation }}</p>
+{%- endif %}
 {%- if member.thesis and member.thesis != "" %}
 <p class="lab-thesis">{{ member.thesis }}</p>
 {%- endif %}
@@ -132,4 +140,3 @@ author_profile: true
 </ul>
 {%- endif %}
 {%- endfor %}
-
