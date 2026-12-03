@@ -8,8 +8,8 @@ main:
   - title: "Publications"
     url: /publications/
 
-  #- title: "Talks"
-  #  url: /talks/    
+  - title: "Brain Health, Ageing & Cognition Lab (BHACL)"
+    url: /lab/    
 
   - title: "Teaching"
     url: /teaching/  
