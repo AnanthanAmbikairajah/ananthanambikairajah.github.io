@@ -4,34 +4,42 @@
 
 - name: Tergel Namsrai
   level: Masters
-  University: Australian National University
   year: 2020
+  affiliation: Australian National University
 
 - name: Stephen Rowe
   level: Honours
   year: 2026
+  affiliation: University of Canberra
 - name: Khanak Lashkari
   level: Honours
   year: 2026
+  affiliation: University of Canberra
 - name: Nicole Williams
   level: Honours
   year: 2026
+  affiliation: University of Canberra
 - name: Abha Modak
   level: Honours
-  year: 2026
+  year: 2026  
+  affiliation: University of Canberra
 
 - name: Emily Clay
   level: Honours
   year: 2024
+  affiliation: University of Canberra
 - name: Caleb Walk
   level: Honours
   year: 2024
+  affiliation: University of Canberra
 - name: Deahne Hurditch
   level: Honours
   year: 2024
+  affiliation: University of Canberra
 - name: Sebastian Armstrong
   level: Honours
   year: 2024
+  affiliation: University of Canberra
 
 - name: Siena Montgomery
   level: Honours
@@ -43,9 +51,11 @@
 - name: Letetia Mackenzie
   level: Honours
   year: 2022
+  affiliation: University of Canberra
 - name: Mateus Viana Dos Santos
   level: Honours
   year: 2022
+  affiliation: University of Canberra  
 - name: Tarun Sharma
   level: Honours
   year: 2022
